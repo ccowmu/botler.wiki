@@ -6,5 +6,5 @@ Command help can be found on this wiki or by typing "!man <command>" in a room w
 
 ### Commands
 
-*[Choose](https://github.com/ccowmu/botler/wiki/Choose)
-*[Notes](https://github.com/ccowmu/botler/wiki/Notes)
+* [Choose](https://github.com/ccowmu/botler/wiki/Choose)
+* [Notes](https://github.com/ccowmu/botler/wiki/Notes)
