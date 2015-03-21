@@ -2,10 +2,8 @@
 
 To use the command, type "!choose" followed by the options, separated by commas. Botler will then respond to you with his choice.
 
-## Header
-### Header
+### Examples
 
-Examples:
     !choose funding, schedule
 
     !choose Sweetwaters, The Den, Campus Wok
