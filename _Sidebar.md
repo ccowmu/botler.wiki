@@ -1,4 +1,4 @@
 [Home](https://github.com/ccowmu/botler/wiki)
 
-Commands
+### Commands
 * [Choose](https://github.com/ccowmu/botler/wiki/Choose)
